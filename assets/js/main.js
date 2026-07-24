@@ -1,14 +1,13 @@
 /* Estate & Oak — site behavior */
 
 /* ------------------------------------------------------------------
-   BOOKING LINK — placeholder.
-   When the Aryeo landing page is live, replace the URL below and every
-   "Book Now" button across the site updates automatically.
+   BOOKING LINK
+   Every "Book Now" button across the site points to this URL.
 ------------------------------------------------------------------- */
-const ARYEO_BOOKING_URL = "https://booking.estateandoak.com"; // TODO: replace with real Aryeo URL
+const BOOKING_URL = "https://estateandoak.hd.pics/order";
 
 document.querySelectorAll("[data-book]").forEach((el) => {
-  el.setAttribute("href", ARYEO_BOOKING_URL);
+  el.setAttribute("href", BOOKING_URL);
   el.setAttribute("target", "_blank");
   el.setAttribute("rel", "noopener");
 });
